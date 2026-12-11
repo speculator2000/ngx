@@ -1,0 +1,5 @@
+streamlit>=1.43
+pandas>=2.2
+altair>=5
+pypdf>=4.0
+requests>=2.31
